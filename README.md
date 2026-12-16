@@ -48,7 +48,7 @@ The loop repeatedly reasons over a research question, acts by fetching corpus re
 - `traces/` contains JSON trace files
 - `evidence/broken_citation.md` demonstrates verifier failure
 
-## 300-word reflection
+## reflection
 
 The project starts with query decomposition rather than direct answer generation. Five sub-queries make the research scope observable and allow the pipeline to track support counts by source. The coverage class provides a before/after report and a single gap-requery pass, preventing an unbounded agent loop. This separation of planning and evidence retrieval also makes it possible to inspect whether the system found independent support rather than relying on a single repeated source.
 
