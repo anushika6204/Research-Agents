@@ -1,0 +1,34 @@
+{
+  "scenario": 1,
+  "question": "How can cities cut transport emissions by 2030?",
+  "trace": {
+    "question": "How can cities cut transport emissions by 2030?",
+    "sub_queries": [
+      "What do transit investments contribute to urban transport emission reductions?",
+      "How much do electric vehicles reduce transport emissions and lifecycle emissions?",
+      "Which walking and cycling interventions reduce private-car trips?",
+      "How effective are demand management and low-emission zones?",
+      "How can cities reduce freight transport emissions?"
+    ],
+    "coverage_before": {
+      "What do transit investments contribute to urban transport emission reductions?": 2,
+      "How much do electric vehicles reduce transport emissions and lifecycle emissions?": 2,
+      "Which walking and cycling interventions reduce private-car trips?": 2,
+      "How effective are demand management and low-emission zones?": 2,
+      "How can cities reduce freight transport emissions?": 2
+    },
+    "coverage_after": {
+      "What do transit investments contribute to urban transport emission reductions?": 2,
+      "How much do electric vehicles reduce transport emissions and lifecycle emissions?": 2,
+      "Which walking and cycling interventions reduce private-car trips?": 2,
+      "How effective are demand management and low-emission zones?": 2,
+      "How can cities reduce freight transport emissions?": 2
+    },
+    "source_count": 15,
+    "span_count": 15,
+    "conflict_count": 1,
+    "wall_seconds": 5.843,
+    "provider": "offline-local-corpus",
+    "estimated_cost_usd": 0.0
+  }
+}

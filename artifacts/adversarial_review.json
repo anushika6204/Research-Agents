@@ -1,0 +1,37 @@
+[
+  {
+    "finding": "Public transport investment can shift trips from private cars and reduce urban transport emissions by 20-30% in a high-ridership corridor.",
+    "survived_unchanged": true,
+    "counter_evidence_span_ids": [
+      "6810206288#0"
+    ]
+  },
+  {
+    "finding": "Dedicated bus corridors can reduce corridor carbon dioxide emissions by 12-18% while improving reliability and access.",
+    "survived_unchanged": true,
+    "counter_evidence_span_ids": [
+      "b6db171579#0"
+    ]
+  },
+  {
+    "finding": "Battery electric vehicles produce lower lifecycle greenhouse gas emissions than comparable gasoline cars in most electricity grids.",
+    "survived_unchanged": true,
+    "counter_evidence_span_ids": [
+      "cc4d23c9e1#0"
+    ]
+  },
+  {
+    "finding": "Electric vehicle adoption reduces tailpipe emissions, with lifecycle benefits increasing as electricity generation becomes cleaner.",
+    "survived_unchanged": true,
+    "counter_evidence_span_ids": [
+      "d83e77bdf7#0"
+    ]
+  },
+  {
+    "finding": "Safe walking and cycling networks can increase active travel and reduce short car journeys in dense and well-connected neighborhoods.",
+    "survived_unchanged": true,
+    "counter_evidence_span_ids": [
+      "f1b1d55993#0"
+    ]
+  }
+]

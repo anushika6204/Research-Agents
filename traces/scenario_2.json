@@ -1,0 +1,34 @@
+{
+  "scenario": 2,
+  "question": "Which energy policies most effectively accelerate the clean-energy transition?",
+  "trace": {
+    "question": "Which energy policies most effectively accelerate the clean-energy transition?",
+    "sub_queries": [
+      "How does renewable power reduce grid emissions?",
+      "Which storage policies increase renewable integration?",
+      "How do carbon prices affect fossil-fuel investment?",
+      "Which energy efficiency policies reduce demand?",
+      "How do grid expansion and interconnection improve reliability?"
+    ],
+    "coverage_before": {
+      "How does renewable power reduce grid emissions?": 2,
+      "Which storage policies increase renewable integration?": 2,
+      "How do carbon prices affect fossil-fuel investment?": 2,
+      "Which energy efficiency policies reduce demand?": 2,
+      "How do grid expansion and interconnection improve reliability?": 2
+    },
+    "coverage_after": {
+      "How does renewable power reduce grid emissions?": 2,
+      "Which storage policies increase renewable integration?": 2,
+      "How do carbon prices affect fossil-fuel investment?": 2,
+      "Which energy efficiency policies reduce demand?": 2,
+      "How do grid expansion and interconnection improve reliability?": 2
+    },
+    "source_count": 15,
+    "span_count": 15,
+    "conflict_count": 1,
+    "wall_seconds": 5.613,
+    "provider": "offline-local-corpus",
+    "estimated_cost_usd": 0.0
+  }
+}

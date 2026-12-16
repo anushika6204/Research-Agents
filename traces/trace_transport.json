@@ -1,0 +1,16 @@
+{
+  "agent_loop": [
+    {
+      "phase": "reason",
+      "observation": "Question decomposed"
+    },
+    {
+      "phase": "act",
+      "observation": "Fetched local corpus sources"
+    },
+    {
+      "phase": "observe",
+      "observation": "15 sources evaluated"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "scenario": 3,
+  "question": "How can buildings reduce operational and embodied emissions?",
+  "trace": {
+    "question": "How can buildings reduce operational and embodied emissions?",
+    "sub_queries": [
+      "How can building codes reduce operational energy use?",
+      "Which heat-pump policies lower building emissions?",
+      "How does building retrofitting reduce energy demand?",
+      "How can low-carbon materials reduce embodied emissions?",
+      "How do electrification and clean grids interact for buildings?"
+    ],
+    "coverage_before": {
+      "How can building codes reduce operational energy use?": 2,
+      "Which heat-pump policies lower building emissions?": 2,
+      "How does building retrofitting reduce energy demand?": 2,
+      "How can low-carbon materials reduce embodied emissions?": 2,
+      "How do electrification and clean grids interact for buildings?": 2
+    },
+    "coverage_after": {
+      "How can building codes reduce operational energy use?": 2,
+      "Which heat-pump policies lower building emissions?": 2,
+      "How does building retrofitting reduce energy demand?": 2,
+      "How can low-carbon materials reduce embodied emissions?": 2,
+      "How do electrification and clean grids interact for buildings?": 2
+    },
+    "source_count": 15,
+    "span_count": 15,
+    "conflict_count": 1,
+    "wall_seconds": 6.941,
+    "provider": "offline-local-corpus",
+    "estimated_cost_usd": 0.0
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "brief": "brief.md",
+  "store": "artifacts/span_store.json",
+  "result": "run verify_citations.py"
+}

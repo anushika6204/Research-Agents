@@ -1,0 +1,92 @@
+[
+  {
+    "question": "How can cities cut transport emissions by 2030?",
+    "sub_queries": [
+      "What do transit investments contribute to urban transport emission reductions?",
+      "How much do electric vehicles reduce transport emissions and lifecycle emissions?",
+      "Which walking and cycling interventions reduce private-car trips?",
+      "How effective are demand management and low-emission zones?",
+      "How can cities reduce freight transport emissions?"
+    ],
+    "coverage_before": {
+      "What do transit investments contribute to urban transport emission reductions?": 2,
+      "How much do electric vehicles reduce transport emissions and lifecycle emissions?": 2,
+      "Which walking and cycling interventions reduce private-car trips?": 2,
+      "How effective are demand management and low-emission zones?": 2,
+      "How can cities reduce freight transport emissions?": 2
+    },
+    "coverage_after": {
+      "What do transit investments contribute to urban transport emission reductions?": 2,
+      "How much do electric vehicles reduce transport emissions and lifecycle emissions?": 2,
+      "Which walking and cycling interventions reduce private-car trips?": 2,
+      "How effective are demand management and low-emission zones?": 2,
+      "How can cities reduce freight transport emissions?": 2
+    },
+    "source_count": 15,
+    "span_count": 15,
+    "conflict_count": 1,
+    "wall_seconds": 5.843,
+    "provider": "offline-local-corpus",
+    "estimated_cost_usd": 0.0
+  },
+  {
+    "question": "Which energy policies most effectively accelerate the clean-energy transition?",
+    "sub_queries": [
+      "How does renewable power reduce grid emissions?",
+      "Which storage policies increase renewable integration?",
+      "How do carbon prices affect fossil-fuel investment?",
+      "Which energy efficiency policies reduce demand?",
+      "How do grid expansion and interconnection improve reliability?"
+    ],
+    "coverage_before": {
+      "How does renewable power reduce grid emissions?": 2,
+      "Which storage policies increase renewable integration?": 2,
+      "How do carbon prices affect fossil-fuel investment?": 2,
+      "Which energy efficiency policies reduce demand?": 2,
+      "How do grid expansion and interconnection improve reliability?": 2
+    },
+    "coverage_after": {
+      "How does renewable power reduce grid emissions?": 2,
+      "Which storage policies increase renewable integration?": 2,
+      "How do carbon prices affect fossil-fuel investment?": 2,
+      "Which energy efficiency policies reduce demand?": 2,
+      "How do grid expansion and interconnection improve reliability?": 2
+    },
+    "source_count": 15,
+    "span_count": 15,
+    "conflict_count": 1,
+    "wall_seconds": 5.613,
+    "provider": "offline-local-corpus",
+    "estimated_cost_usd": 0.0
+  },
+  {
+    "question": "How can buildings reduce operational and embodied emissions?",
+    "sub_queries": [
+      "How can building codes reduce operational energy use?",
+      "Which heat-pump policies lower building emissions?",
+      "How does building retrofitting reduce energy demand?",
+      "How can low-carbon materials reduce embodied emissions?",
+      "How do electrification and clean grids interact for buildings?"
+    ],
+    "coverage_before": {
+      "How can building codes reduce operational energy use?": 2,
+      "Which heat-pump policies lower building emissions?": 2,
+      "How does building retrofitting reduce energy demand?": 2,
+      "How can low-carbon materials reduce embodied emissions?": 2,
+      "How do electrification and clean grids interact for buildings?": 2
+    },
+    "coverage_after": {
+      "How can building codes reduce operational energy use?": 2,
+      "Which heat-pump policies lower building emissions?": 2,
+      "How does building retrofitting reduce energy demand?": 2,
+      "How can low-carbon materials reduce embodied emissions?": 2,
+      "How do electrification and clean grids interact for buildings?": 2
+    },
+    "source_count": 15,
+    "span_count": 15,
+    "conflict_count": 1,
+    "wall_seconds": 6.941,
+    "provider": "offline-local-corpus",
+    "estimated_cost_usd": 0.0
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "source_id": "iea-1",
+    "title": "IEA \u2014 Urban public transport",
+    "url": "https://www.iea.org/reports/urban-public-transport",
+    "published": "2025-04-10",
+    "authority_recency_independence": 0.495
+  },
+  {
+    "source_id": "worldbank-1",
+    "title": "World Bank \u2014 Bus rapid transit",
+    "url": "https://www.worldbank.org/en/topic/transport/public-transport",
+    "published": "2024-09-18",
+    "authority_recency_independence": 0.461
+  },
+  {
+    "source_id": "epa-1",
+    "title": "US EPA \u2014 Electric vehicle benefits",
+    "url": "https://www.epa.gov/greenvehicles/electric-vehicle-myths",
+    "published": "2025-02-14",
+    "authority_recency_independence": 0.816
+  },
+  {
+    "source_id": "ipcc-1",
+    "title": "IPCC \u2014 Transport mitigation",
+    "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-10",
+    "published": "2022-04-04",
+    "authority_recency_independence": 0.212
+  },
+  {
+    "source_id": "who-1",
+    "title": "WHO \u2014 Active transport",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "published": "2024-06-26",
+    "authority_recency_independence": 0.301
+  },
+  {
+    "source_id": "c40-1",
+    "title": "C40 \u2014 Active mobility",
+    "url": "https://www.c40.org/what-we-do/scaling-up-climate-action/active-mobility",
+    "published": "2024-11-05",
+    "authority_recency_independence": 0.552
+  },
+  {
+    "source_id": "un-1",
+    "title": "UN Habitat \u2014 Low-emission zones",
+    "url": "https://unhabitat.org/urban-mobility",
+    "published": "2023-08-21",
+    "authority_recency_independence": 0.467
+  },
+  {
+    "source_id": "eu-1",
+    "title": "European Commission \u2014 Urban mobility",
+    "url": "https://transport.ec.europa.eu/transport-themes/urban-transport_en",
+    "published": "2025-01-30",
+    "authority_recency_independence": 0.325
+  },
+  {
+    "source_id": "irena-1",
+    "title": "IRENA \u2014 Freight decarbonization",
+    "url": "https://www.irena.org/Publications/2021/Jun/Innovation-outlook-Smart-charge",
+    "published": "2024-07-12",
+    "authority_recency_independence": 0.45
+  },
+  {
+    "source_id": "ilo-1",
+    "title": "ILO \u2014 Sustainable freight",
+    "url": "https://www.ilo.org/topics/green-economy",
+    "published": "2023-10-09",
+    "authority_recency_independence": 0.477
+  },
+  {
+    "source_id": "iea-2",
+    "title": "IEA \u2014 Renewable power",
+    "url": "https://www.iea.org/reports/renewables-2024",
+    "published": "2024-10-09",
+    "authority_recency_independence": 0.465
+  },
+  {
+    "source_id": "irena-2",
+    "title": "IRENA \u2014 Renewable integration",
+    "url": "https://www.irena.org/Publications/2024/Renewable-Power-Generation-Costs-in-2023",
+    "published": "2024-07-01",
+    "authority_recency_independence": 0.449
+  },
+  {
+    "source_id": "worldbank-2",
+    "title": "World Bank \u2014 Building efficiency",
+    "url": "https://www.worldbank.org/en/topic/energy/publication/energyefficientbuildings",
+    "published": "2024-03-19",
+    "authority_recency_independence": 0.432
+  },
+  {
+    "source_id": "iea-3",
+    "title": "IEA \u2014 Buildings heat pumps",
+    "url": "https://www.iea.org/energy-system/buildings",
+    "published": "2025-03-08",
+    "authority_recency_independence": 0.489
+  },
+  {
+    "source_id": "unep-1",
+    "title": "UNEP \u2014 Low-carbon construction",
+    "url": "https://www.unep.org/topics/cities/built-environment",
+    "published": "2024-12-02",
+    "authority_recency_independence": 0.557
+  }
+]
